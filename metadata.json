@@ -1,0 +1,6 @@
+{
+  "name": "Giggl Developer Console",
+  "description": "Interactive Phase 1 Architecture Blueprint, Database Schema Designer, and Expo Router Screen Flow Simulator for Giggl: Tamil Nadu's Immersive Service Marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
